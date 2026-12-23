@@ -142,4 +142,4 @@ distance from the drawn coast 12.2 nm.
 
 ## Project set up
 
-- Anchor Chain plugin that loads and logs, config file, Mod Manager entry; build plan in [docs/plan.md](docs/plan.md).
+- Anchor Chain plugin that loads and logs, config file, Mod Manager entry.
