@@ -33,3 +33,11 @@ workshop/promotion.md
 docs/test-*
 docs/testing.md
 **/test-shots*/
+
+# spare pictures stay local, never in this repo
+/workshop/screenshots/03-baltic.jpg
+/workshop/screenshots/04-mediterranean.jpg
+/workshop/screenshots/05-giuk-gap.jpg
+/workshop/screenshots/06-western-pacific.jpg
+/workshop/screenshots/09-layers-menu.jpg
+/workshop/screenshots/10-germany-1985.jpg

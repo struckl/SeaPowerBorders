@@ -83,10 +83,10 @@ Then add the screenshots on the Workshop page itself: open the item while signed
 | 8 | 02-kola-northern-fleet | the Northern Fleet bases on the Kola peninsula |
 | 9 | 11-germany-1991 | Germany in 1991: Berlin, Chemnitz instead of Karl-Marx-Stadt |
 | 10 | 07-night-theme | the night map |
-| 11 | 09-layers-menu | the Borders and Cities and bases entries in the map's Layers menu |
+| 11 | 22-layers-menu | the Borders and Cities and bases entries in the map's Layers menu |
 | 12-14 | 15, 17, 16 (coastal line) | the optional coastal distance line off Lofoten, in the Aegean (a uniform 12 nm - Greece and Turkey claimed 6 there in 1985) and round the Black Sea. Say in the caption that it is a distance, not a territorial limit |
 
-The other files in `workshop/screenshots/` are spare; 01-11 were taken before the borders existed, so they show
+Spare pictures are not kept in this repo. 01-11 were taken before the borders existed, so they show
 cities and bases only. All were taken in the game at 4K, the FPS strip cut off, resized to 1920 × 1057 (JPG quality
 90), day theme, HUD visible, in the missions *Trollfjorden* (1985) and *Strawberries Can Kill* (1991).
 
